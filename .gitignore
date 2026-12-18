@@ -1,0 +1,9 @@
+*.json
+*.zip
+.env*
+.testdeps/
+__pycache__/
+WTF/
+SavedVariables/
+*.log
+*.bak
