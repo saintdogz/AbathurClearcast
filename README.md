@@ -2,7 +2,7 @@
 
 Animated emerald leaves for Clearcasting and blue moonlight for Innervate from any druid.
 
-WoW Forever · Interface 16001 · Created by Botanical Saintdogz and ChatGPT
+WoW Forever · Interface 16001 · Created by Saintdogz and ChatGPT
 
 [Download the latest addon ZIP](https://github.com/saintdogz/AbathurClearcast/releases/latest) · Extract the **AbathurClearcast** folder into `_forever_/Interface/AddOns/`.
 

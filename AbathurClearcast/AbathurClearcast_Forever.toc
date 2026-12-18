@@ -2,6 +2,6 @@
 ## Title: Abathur Clearcast
 ## Notes: Emerald Clearcasting and blue Innervate alerts. /abacc both
 ## Version: 1.2.0
-## Author: Botanical Saintdogz and ChatGPT
+## Author: Saintdogz and ChatGPT
 ## SavedVariablesPerCharacter: AbathurClearcastDB
 Clearcast.lua

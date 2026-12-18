@@ -1,5 +1,5 @@
 Abathur Clearcast 1.2.0 | WoW Forever 16001
-Created by Botanical Saintdogz and ChatGPT
+Created by Saintdogz and ChatGPT
 
 Close WoW and replace the AbathurClearcast folder under _forever_\Interface\AddOns.
 On a Druid with Omen of Clarity, run /abacc on outside combat.

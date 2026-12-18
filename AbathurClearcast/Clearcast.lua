@@ -1,4 +1,4 @@
--- Abathur Clearcast | Botanical Saintdogz and ChatGPT
+-- Abathur Clearcast | Saintdogz and ChatGPT
 -- Blizzard owns live visibility. Never inspect a live button or its aura.
 local addon = "Abathur Clearcast"
 local spell = 16870
